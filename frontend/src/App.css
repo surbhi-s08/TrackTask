@@ -31,7 +31,21 @@ html {
 
 body {
   min-width: 320px;
+  width: 100%;
   margin: 0;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
 }
 
 a {
@@ -559,4 +573,10 @@ a {
   .hero-buttons a {
     width: 100%;
   }
+}
+.logo-image {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  border-radius: 8px;
 }

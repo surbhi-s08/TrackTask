@@ -8,7 +8,11 @@ function App() {
       {/* Navbar */}
       <nav className="navbar">
         <a href="#home" className="logo">
-          <span className="logo-icon">T</span>
+          <img
+  src="/tracktask-logo.png"
+  alt="TrackTask Logo"
+  className="logo-image"
+/>
           <span>TrackTask</span>
         </a>
 
@@ -146,7 +150,11 @@ function App() {
       <footer className="footer">
 
         <a href="#home" className="logo">
-          <span className="logo-icon">T</span>
+          <img
+  src="/tracktask-logo.png"
+  alt="TrackTask Logo"
+  className="logo-image"
+/>
           <span>TrackTask</span>
         </a>
 

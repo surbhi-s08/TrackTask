@@ -1,0 +1,351 @@
+
+/* =================================
+   TRACKTASK - REGISTER PAGE
+================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+.register-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #F2F7F3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* =================================
+   LOGO
+================================= */
+
+.register-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-decoration: none;
+  margin-bottom: 25px;
+  color: #064D2B;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.register-logo img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+/* =================================
+   REGISTER CARD
+================================= */
+
+.register-card {
+  width: 100%;
+  max-width: 450px;
+  background: #FFFFFF;
+  padding: 35px 38px;
+  border-radius: 14px;
+  box-shadow: 0 5px 25px rgba(6, 77, 43, 0.09);
+}
+
+/* =================================
+   HEADING
+================================= */
+
+.register-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.register-heading h1 {
+  color: #064D2B;
+  font-size: 27px;
+  font-weight: 700;
+  margin: 0 0 9px;
+}
+
+.register-heading p {
+  color: #666666;
+  font-size: 14px;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* =================================
+   FORM GROUPS
+================================= */
+
+.register-form-group {
+  width: 100%;
+  margin-bottom: 19px;
+  text-align: left;
+}
+
+.register-form-group label {
+  display: block;
+  width: 100%;
+  text-align: left;
+  color: #202020;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* =================================
+   INPUT FIELDS
+================================= */
+
+.register-form-group input {
+  width: 100%;
+  height: 46px;
+  padding: 0 13px;
+  border: 1px solid #D5DDD7;
+  border-radius: 7px;
+  background: #FFFFFF;
+  color: #202020;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.register-form-group input::placeholder {
+  color: #999999;
+}
+
+.register-form-group input:focus {
+  border-color: #107C41;
+  box-shadow: 0 0 0 3px rgba(16, 124, 65, 0.10);
+}
+
+/* =================================
+   PASSWORD INPUT
+================================= */
+
+.register-password-wrapper {
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.register-password-wrapper input {
+  width: 100%;
+  padding-right: 65px;
+}
+
+.register-password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: #107C41;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.register-password-toggle:hover {
+  color: #064D2B;
+}
+
+/* =================================
+   EMAIL ERROR
+================================= */
+
+.email-error {
+  color: #D93025;
+  font-size: 12px;
+  margin-top: 7px;
+  margin-bottom: 0;
+  text-align: left;
+  line-height: 1.5;
+}
+
+/* =================================
+   PASSWORD ERROR
+================================= */
+
+.password-error {
+  color: #D93025;
+  font-size: 12px;
+  margin-top: 7px;
+  margin-bottom: 0;
+  text-align: left;
+  line-height: 1.5;
+}
+
+/* =================================
+   PASSWORD REQUIREMENTS
+================================= */
+
+.password-requirements {
+  margin-top: 8px;
+  text-align: left;
+}
+
+.password-requirements p {
+  font-size: 12px;
+  margin: 5px 0;
+  line-height: 1.4;
+}
+
+.password-requirements .invalid {
+  color: #D93025;
+}
+
+.password-requirements .valid {
+  color: #107C41;
+}
+
+/* =================================
+   TERMS AND CONDITIONS
+================================= */
+
+.register-terms {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 5px 0 19px;
+  color: #444444;
+  font-size: 12px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.register-terms input {
+  width: 15px;
+  height: 15px;
+  accent-color: #107C41;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* =================================
+   GENERAL ERROR / SUCCESS MESSAGE
+================================= */
+
+.register-message {
+  color: #D93025;
+  font-size: 13px;
+  margin: 10px 0;
+  text-align: left;
+  line-height: 1.5;
+}
+
+.register-success {
+  color: #107C41;
+  font-size: 13px;
+  margin: 10px 0;
+  text-align: left;
+  line-height: 1.5;
+}
+
+/* =================================
+   CREATE ACCOUNT BUTTON
+================================= */
+
+.register-submit {
+  width: 100%;
+  height: 47px;
+  background: #107C41;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease,
+              transform 0.2s ease;
+}
+
+.register-submit:hover {
+  background: #064D2B;
+}
+
+.register-submit:active {
+  transform: scale(0.98);
+}
+
+/* =================================
+   LOGIN LINK
+================================= */
+
+.register-login-prompt {
+  text-align: center;
+  color: #666666;
+  font-size: 13px;
+  margin: 22px 0 0;
+}
+
+.register-login-prompt a {
+  color: #107C41;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.register-login-prompt a:hover {
+  color: #064D2B;
+  text-decoration: underline;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+.register-footer {
+  color: #888888;
+  font-size: 12px;
+  text-align: center;
+  margin: 25px 0 0;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 480px) {
+  .register-page {
+    padding: 25px 15px;
+  }
+
+  .register-card {
+    padding: 28px 22px;
+  }
+
+  .register-logo {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
+  .register-logo img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .register-heading h1 {
+    font-size: 24px;
+  }
+
+  .register-heading p {
+    font-size: 13px;
+  }
+
+  .register-form-group input {
+    height: 44px;
+    font-size: 13px;
+  }
+
+  .register-submit {
+    height: 45px;
+  }
+}
